@@ -38,3 +38,20 @@ Sprint 1
 Sprint Planning: 2hrs
 
 Documentation: 2hrs
+
+### Niki Adamacopoulos
+
+Sprint 1
+
+Sprint Planning: 2hrs
+
+Documentation: 1hr
+
+
+### Mostafa Hassan
+
+Sprint 1
+
+Sprint Planning: 2hrs
+
+Documentation: 1hr
