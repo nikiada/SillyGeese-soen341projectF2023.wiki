@@ -1,4 +1,4 @@
-Franco G. Moro 40176315
+# Franco G. Moro 40176315
 
 Sprint 1
 
@@ -11,7 +11,7 @@ Documentation: 2hrs
 Database Schema: 1hr
 
 
-Jean Naima 40210371
+# Jean Naima 40210371
 
 Sprint 1
 
@@ -21,7 +21,8 @@ Sprint planning: 2hrs
 
 Documentation: 2hrs
 
-Anh Vi 40252504
+
+# Anh Vi 40252504
 
 Sprint 1
 
@@ -29,7 +30,8 @@ Sprint planning: 2hrs
 
 Documentation: 3hrs
 
-Adam Oughourlian 40246313
+
+# Adam Oughourlian 40246313
 
 Sprint 1
 
