@@ -40,3 +40,5 @@ Points:
 - To plan for the next sprint we also agreed on 'Issues' to keep track of tasks and for clear task distribution
 
 Note: All group members are able to access the code and it functions properly
+
+---------------------------------------------------------- Sprint 2 ---------------------------------------------------------
