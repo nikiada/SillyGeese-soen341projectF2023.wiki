@@ -1,4 +1,4 @@
-
+---------------------------- Sprint 1 ----------------------------
 **Meeting 1: 21/09/2023 (during lab period 4:15pm-5:55pm)**
 - Define user stories
 - Choose tools/frameworks used
