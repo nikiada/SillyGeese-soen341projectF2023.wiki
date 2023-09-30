@@ -39,7 +39,7 @@ Sprint Planning: 2hrs
 
 Documentation: 2hrs
 
-### Niki Adamacopoulos
+### Niki Adamacopoulos 40245624
 
 Sprint 1
 
