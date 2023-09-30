@@ -28,3 +28,11 @@ Sprint 1
 Sprint planning: 2hrs
 
 Documentation: 3hrs
+
+Adam Oughourlian 40246313
+
+Sprint 1
+
+Sprint Planning: 2hrs
+
+Documentation: 2hrs
