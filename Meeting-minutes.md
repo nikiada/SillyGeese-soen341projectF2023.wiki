@@ -1,11 +1,12 @@
 
-21/09/2023 (during lab period 4:15pm-5:55pm)
+**21/09/2023 (during lab period 4:15pm-5:55pm)**
 - Define user stories
-- Choose tools/frameworks used.
+- Choose tools/frameworks used
+- Chose Angular for ease of developing 
 
 Availabilities for next group meeting: Sunday evening (9pm)
 
-24/09/2023 (9pm)
+**24/09/2023 (9pm)**
 
 Points 
 - Break down of the user stories
@@ -16,9 +17,12 @@ Questions:
 	How accurate must estimates be?
 	Ideal hours for tasks or what?
 
-28/09/2024 (during lab period 4:15pm-6:20pm)
+**28/09/2024 (during lab period 4:15pm-6:20pm)**
+The TA answered the questions we had in our last meeting
 
 Points:
-- Estimate tasks
-- Assign Tasks
-- Write wiki
+- Estimate tasks (based on complexities and dependencies - each story point is 1.5 hours)
+- Assign Tasks (taking into account the dependencies so that nobody has to wait on someone else's work)
+- Write wiki (discussed with the TA which page to write where and how to organize the pages)
+- For the first sprint, the TA agreed that it is ok to only include a picture of the Sprint planning and user stories
+- To plan for the next sprint we also agreed on 'Issues' to keep track of tasks and for clear task distribution
