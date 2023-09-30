@@ -1,4 +1,4 @@
-<a href="https://docs.google.com/spreadsheets/d/118v-uQ-d2meTWGKgROW4IEmttCjeUqvnf6RFjcf8tfk/edit?usp=sharing">Link</a> to google sheets to view spring planning. The following pictures are screenshots of the linked google sheets for ease of viewing.
+<a href="https://docs.google.com/spreadsheets/d/118v-uQ-d2meTWGKgROW4IEmttCjeUqvnf6RFjcf8tfk/edit?usp=sharing">Link</a> to google sheets to view sprint planning. The following pictures are screenshots of the linked google sheets for ease of viewing.
 
 ### User Stories
 
