@@ -9,7 +9,10 @@ Availabilities for next group meeting: Sunday evening (9pm)
 **24/09/2023 (9pm)**
 
 Points 
-- Break down of the user stories
+- Break down of the user stories into tasks
+- Created a google sheets to plan for the next sprint
+- Discussed any additional tasks (login page and user restrictions)
+
 Questions:
 	Expected hours of work?
 	Are stories meant to be closed every sprint?
@@ -18,7 +21,6 @@ Questions:
 	Ideal hours for tasks or what?
 
 **28/09/2024 (during lab period 4:15pm-6:20pm)**
-The TA answered the questions we had in our last meeting
 
 Points:
 - Estimate tasks (based on complexities and dependencies - each story point is 1.5 hours)
