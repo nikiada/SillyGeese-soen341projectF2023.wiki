@@ -1,11 +1,11 @@
 User Stories:
 
 
-![image](https://github.com/nikiada/SillyGeese-soen341projectF2023/assets/115842475/9e53bdab-7ff3-4ee7-a727-32830891027a)
+![image](https://github.com/nikiada/SillyGeese-soen341projectF2023/assets/115842475/828babb7-963b-4493-a492-1bc6a64be10f)
 
 
 Tasks:
 
 
 
-![image](https://github.com/nikiada/SillyGeese-soen341projectF2023/assets/115842475/ee8da411-5d2d-4b29-9113-a56d9d619a55)
+![image](https://github.com/nikiada/SillyGeese-soen341projectF2023/assets/115842475/4442c8ed-55b1-489f-853d-833aaff30201)
