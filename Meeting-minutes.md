@@ -1,5 +1,5 @@
 
-** Meeting 1: 21/09/2023 (during lab period 4:15pm-5:55pm)**
+**Meeting 1: 21/09/2023 (during lab period 4:15pm-5:55pm)**
 - Define user stories
 - Choose tools/frameworks used
 - Chose Angular for ease of developing 
@@ -8,7 +8,7 @@ Availabilities for next group meeting: Sunday evening (9pm)
 
 ***
 
-** Meeting 2: 24/09/2023 (9pm)**
+**Meeting 2: 24/09/2023 (9pm)**
 
 Points 
 - Break down of the user stories into tasks
@@ -28,7 +28,7 @@ Next meeting is during the lab period
 
 ***
 
-** Meeting 3: 28/09/2024 (during lab period 4:15pm-6:20pm)**
+**Meeting 3: 28/09/2024 (during lab period 4:15pm-6:20pm)**
 
 Points:
 - Estimate tasks (based on complexities and dependencies - each story point is 1.5 hours)
