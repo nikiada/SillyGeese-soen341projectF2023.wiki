@@ -1,3 +1,5 @@
+Link to google sheets: https://docs.google.com/spreadsheets/d/118v-uQ-d2meTWGKgROW4IEmttCjeUqvnf6RFjcf8tfk/edit?usp=sharing
+
 ### User Stories
 
 <img width="1157" alt="Screen Shot 2023-09-29 at 10 39 16 PM" src="https://github.com/nikiada/SillyGeese-soen341projectF2023/assets/135871591/4bb18884-be77-44d4-9c7e-d49091a3590f">
