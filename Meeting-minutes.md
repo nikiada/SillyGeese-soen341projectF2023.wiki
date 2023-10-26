@@ -45,6 +45,8 @@ Note: All group members are able to access the code and it functions properly
 --------------------------------------------------------- Sprint 2 --------------------------------------------------------
 
 **Meeting 4: 25/10/2023 (over Discord at 9pm)**
+
+
 Points:
 - Talked about the 4 tasks to complete for Sprint 2 (Search for properties, Requests for visits for properties, CRUD operations on properties, and CRUD properties on brokers)
 - Demonstrated Requests for visits for properties, listings page for properties, and CRUD properties on brokers
