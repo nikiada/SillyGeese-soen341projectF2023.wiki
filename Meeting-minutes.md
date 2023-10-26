@@ -30,7 +30,7 @@ Next meeting is during the lab period
 
 ***
 
-**Meeting 3: 28/09/2024 (during lab period 4:15pm-6:20pm)**
+**Meeting 3: 28/09/2023 (during lab period 4:15pm-6:20pm)**
 
 Points:
 - Estimate tasks (based on complexities and dependencies - each story point is 1.5 hours)
@@ -43,3 +43,13 @@ Note: All group members are able to access the code and it functions properly
 
 
 --------------------------------------------------------- Sprint 2 --------------------------------------------------------
+
+**Meeting 4: 25/10/2023 (over Discord at 9pm)**
+Points:
+- Talked about the 4 tasks to complete for Sprint 2 (Search for properties, Requests for visits for properties, CRUD operations on properties, and CRUD properties on brokers)
+- Demonstrated Requests for visits for properties, listings page for properties, and CRUD properties on brokers
+- Discussed task to finish before lab period (CRUD operations on properties and Search for properties)
+- Set up the workflow for GitHub (continuous integration)
+- Talked about planning for the next sprint to do this weekend
+- Planned to have 2 meetings before next Sprint
+
