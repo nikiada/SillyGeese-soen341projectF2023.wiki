@@ -16,7 +16,7 @@ Sprint planning: 2hrs
 
 Acceptance Test: 1hr
 
-LOGIN-1: - [x] #27 : 12hrs
+- [x] #27 : 12hrs
 
 
 ### Jean Naima 40210371
