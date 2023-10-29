@@ -10,6 +10,14 @@ Documentation: 2hrs
 
 Database Schema: 1hr
 
+Sprint 2
+
+Sprint planning: 2hrs
+
+Acceptance Test: 1hr
+
+LOGIN-1: #27 : 12hrs
+
 
 ### Jean Naima 40210371
 
