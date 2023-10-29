@@ -56,7 +56,7 @@ Points:
 - Planned to have 2 meetings before next Sprint
 
 
-**Meeting 5: 29/10/23 19:00 (Discord) **
+**Meeting 5: 29/10/23 19:00 (Discord)**
 
 Tasks done:
 - User story acceptance tests
