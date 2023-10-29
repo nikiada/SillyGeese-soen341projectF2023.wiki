@@ -55,3 +55,14 @@ Points:
 - Talked about planning for the next sprint to do this weekend
 - Planned to have 2 meetings before next Sprint
 
+
+**Meeting 5: 29/10/23 19:00 (Discord) **
+
+Tasks done:
+- User story acceptance tests
+- User story creation
+
+Things discussed.
+-  A single search page will be used to search all object types.
+- Discussed implementation of required features of sprint 3.
+
