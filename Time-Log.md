@@ -29,6 +29,15 @@ Sprint planning: 2hrs
 
 Documentation: 2hrs
 
+Sprint 2
+
+Sprint planning: 2hrs
+
+Acceptance Test: 1hr
+
+- [x] #13 : 12hrs
+
+- [x] #29 : 12hrs
 
 ### Anh Vi 40252504
 
