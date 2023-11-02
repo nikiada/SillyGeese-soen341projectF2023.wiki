@@ -47,6 +47,12 @@ Sprint planning: 2hrs
 
 Documentation: 3hrs
 
+Sprint 2
+
+- [x] #25 : 10 hours
+
+- [x] #26 : 10 hours
+
 
 ### Adam Oughourlian 40246313
 
