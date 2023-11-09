@@ -57,6 +57,8 @@ Sprint 3
 
 - [x] #39 : 10 hours
 
+Sprint planning: 2 hours
+
 
 ### Adam Oughourlian 40246313
 
