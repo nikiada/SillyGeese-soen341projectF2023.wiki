@@ -53,6 +53,10 @@ Sprint 2
 
 - [x] #26 : 10 hours
 
+Sprint 3
+
+- [x] #39 : 10 hours
+
 
 ### Adam Oughourlian 40246313
 
