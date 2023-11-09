@@ -62,7 +62,15 @@ Tasks done:
 - User story acceptance tests
 - User story creation
 
-Things discussed.
+Things discussed:
 -  A single search page will be used to search all object types.
 - Discussed implementation of required features of sprint 3.
+
+--------------------------------------------------------- Sprint 3 --------------------------------------------------------
+
+**Meeting 6: 28/09/2023 (during lab period 4:15pm-6:20pm)**
+
+Things discussed:
+- Task distribution for the user stories to be completed for the next sprint
+- Asked the TA about the unit tests and what those tests entails
 
