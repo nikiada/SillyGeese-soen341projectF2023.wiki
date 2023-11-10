@@ -55,7 +55,7 @@ Sprint 2
 
 Sprint 3
 
-- [x] #39 : 10 hours
+- [x] #39 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/39) : 10 hours
 
 Sprint planning: 2 hours
 
