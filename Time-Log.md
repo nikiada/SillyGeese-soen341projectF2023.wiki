@@ -16,7 +16,7 @@ Sprint planning: 2hrs
 
 Acceptance Test: 1hr
 
-- [x] #27 : 12hrs
+- [x] #27 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/27): 12hrs
 
 
 ### Jean Naima 40210371
@@ -35,9 +35,9 @@ Sprint planning: 2hrs
 
 Acceptance Test: 1hr
 
-- [x] #13 : 12hrs
+- [x] #13 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/13): 12hrs
 
-- [x] #29 : 12hrs
+- [x] #29 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/29): 12hrs
 
 ### Anh Vi 40252504
 
@@ -49,9 +49,9 @@ Documentation: 3hrs
 
 Sprint 2
 
-- [x] #25 : 10 hours
+- [x] #25 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/25): 10 hours
 
-- [x] #26 : 10 hours
+- [x] #26 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/26): 10 hours
 
 Sprint 3
 
