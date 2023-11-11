@@ -18,6 +18,11 @@ Acceptance Test: 1hr
 
 - [x] #27 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/27): 12hrs
 
+Sprint 3:
+- My Offers page: https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/42 8 hrs
+- Sprint planning 2hrs
+- 
+
 
 ### Jean Naima 40210371
 
