@@ -103,4 +103,4 @@ Documentation: 1hr
 Sprint 2
 
 Sprint 3
--[] #52 API Unit test
+-[x] #52 API Unit test  https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/52
