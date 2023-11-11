@@ -52,6 +52,8 @@ Sprint 3
 
 - [x] [#17] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/7): 12hrs
 
+Sprint planning: 2hrs
+
 ### Anh Vi 40252504
 
 Sprint 1
