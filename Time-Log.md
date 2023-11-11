@@ -84,3 +84,7 @@ Sprint 1
 Sprint Planning: 2hrs
 
 Documentation: 1hr
+
+Sprint 2
+
+Sprint 3
