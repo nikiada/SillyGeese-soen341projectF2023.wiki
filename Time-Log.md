@@ -44,6 +44,14 @@ Acceptance Test: 1hr
 
 - [x] #29 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/29): 12hrs
 
+Sprint 3
+
+- [x] [#6] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/6): 12hrs
+
+- [x] [#7] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/7): 12hrs
+
+- [x] [#17] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/7): 12hrs
+
 ### Anh Vi 40252504
 
 Sprint 1
