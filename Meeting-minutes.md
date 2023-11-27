@@ -74,3 +74,13 @@ Things discussed:
 - Task distribution for the user stories to be completed for the next sprint
 - Asked the TA about the unit tests and what those tests entails
 
+--------------------------------------------------------- Sprint 4 --------------------------------------------------------
+
+**Meeting 7: 16/11/2023 (during lab period 4:15pm-6:20pm)**
+
+Things discussed:
+- Task distribution for the user stories to be completed for the next sprint
+- Discussed tasks from previous sprints that need to be completed
+- Discussed where points where lost the previous sprint 
+- Spent time to fix our previous mistakes (added labels, etc.)
+- Asked TA about cookies
