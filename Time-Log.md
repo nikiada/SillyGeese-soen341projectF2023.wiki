@@ -118,6 +118,7 @@ Sprint Planning: 2hrs
 Sprint 3
 
 Sprint planning: 2hrs
+Documentation: 2hrs
 
 Sprint 4
 
