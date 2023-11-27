@@ -94,6 +94,12 @@ Sprint 3
 
 Sprint planning: 2 hours
 
+Sprint 4
+
+-[x] #73 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/73) : 2 hours
+
+Sprint planning: 2 hours
+
 
 ### Adam Oughourlian 40246313
 
