@@ -125,8 +125,6 @@ Sprint 4
 
 Sprint planning: 2hrs
 
-- [x] [#47] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/47): 6hrs
-
 Documentation: 2hrs
 
 ### Niki Adamacopoulos 40245624
