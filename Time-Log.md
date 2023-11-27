@@ -63,15 +63,16 @@ Sprint planning: 2hrs
 
 Sprint 4
 
-- [x] [#66] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/66): 12hrs
-- [x] [#67] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/67): 12hrs
-- [x] [#68] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/68): 10hrs
-- [x] [#69] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/69): 4hrs
-- [x] [#71] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/71): 4hrs
-- [x] [#28] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/28): 4hrs
+- [x] [#66] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/66): 8hrs
+- [x] [#67] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/67): 8hrs
+- [x] [#68] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/68): 8hrs
+- [x] [#69] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/69): 2hrs
+- [x] [#71] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/71): 2hrs
+- [x] [#28] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/28): 2hrs
 - [x] [#47] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/47): 8hrs
 - [x] [#50] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/50) : 12hrs
 
+Sprint planning: 2hrs
 
 ### Anh Vi 40252504
 
