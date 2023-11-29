@@ -146,7 +146,10 @@ Sprint Planning: 2hrs
 Documentation: 1hr
 
 Sprint 2
+Documentation 2hrs
 
 Sprint 3
 
-[] #52 API Unit test  https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/52
+- [] #52 API Unit test  https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/52
+
+Sprint 4
