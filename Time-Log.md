@@ -113,7 +113,9 @@ Sprint 2
 
 Sprint Planning: 2hrs
 
-- [x] #29 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/29): 12hrs
+- [x] #29 (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/29): 8hrs
+
+Documentation: 2hrs
 
 Sprint 3
 
@@ -124,8 +126,6 @@ Documentation: 2hrs
 Sprint 4
 
 Sprint planning: 2hrs
-
-- [x] [#47] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/47): 6hrs
 
 Documentation: 2hrs
 
