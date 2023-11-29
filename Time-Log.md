@@ -25,7 +25,7 @@ Sprint 3:
 
 
 Sprint 4:
-
+- https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/66: 8hrs
 - https://github.com/nikiada/SillyGeese-soen341projectF2023/pull/56: 3hrs
 - https://github.com/nikiada/SillyGeese-soen341projectF2023/pull/41: 3hrs
 - Sprint planning: 2hrs
@@ -63,7 +63,6 @@ Sprint planning: 2hrs
 
 Sprint 4
 
-- [x] [#66] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/66): 8hrs
 - [x] [#67] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/67): 8hrs
 - [x] [#68] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/68): 8hrs
 - [x] [#69] (https://github.com/nikiada/SillyGeese-soen341projectF2023/issues/69): 2hrs
